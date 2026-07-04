@@ -1,1 +1,1 @@
-Welcome to the sake wiki!!
+<pre><code>https://github.com/defunkt/sake.wiki.git/code></pre>Welcome to the sake wiki!!
